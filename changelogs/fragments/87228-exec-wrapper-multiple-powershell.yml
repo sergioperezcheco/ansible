@@ -1,0 +1,2 @@
+bugfixes:
+  - powershell exec_wrapper - resolve the target PowerShell interpreter to a single path when multiple ``powershell.exe`` entries are found on ``PATH`` (e.g. both System32 and SysWOW64), avoiding a runtime error where the wrapper treated the resolved value as an array (https://github.com/ansible/ansible/issues/87228).
